@@ -7,7 +7,7 @@ Full-stack **Enterprise Resource Planning (ERP), CRM, Finance & LMS** platform d
 | Service | Path | Stack |
 |---|---|---|
 | **Backend API** | [`/as-server`](https://github.com/diorsolutions/as-server.git) | Fastify 5, TypeScript, Prisma 6, PostgreSQL, Socket.IO, Zod 4, ExcelJS, Vitest |
-| **Frontend Web & PWA** | [`as-ui/`](./as-ui) | React 19, TypeScript, Vite 7, Tailwind CSS 4, SWR, Recharts, Socket.IO Client |
+| **Frontend Web & PWA** | [`/as-ui`](https://github.com/diorsolutions/as-ui.git) | React 19, TypeScript, Vite 7, Tailwind CSS 4, SWR, Recharts, Socket.IO Client |
 | **Database** | PostgreSQL 16 | 45+ relational models, multi-branch tenant isolation, audit logging |
 
 ## Core Modules
